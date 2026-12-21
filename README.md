@@ -33,7 +33,7 @@ I'm open to technical collaboration and consulting around:
 **Real-time Speech Interaction · Human Interaction · On-device AI · AI Characters · Embodied / Physical AI**
 
 <p>
-  <a href="https://yousan.notion.site/"><img src="./assets/links/portfolio.svg" alt="Portfolio" width="23%"></a>
+  <a href="https://ayousanz.pages.dev/en/"><img src="./assets/links/portfolio.svg" alt="Portfolio" width="23%"></a>
   <a href="https://huggingface.co/ayousanz"><img src="https://img.shields.io/badge/Hugging%20Face-ayousanz-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" alt="Hugging Face" width="23%"></a>
   <a href="https://x.com/ayousanz"><img src="./assets/links/x.svg" alt="X" width="23%"></a>
   <a href="https://ayousanz.hatenadiary.jp/archive"><img src="./assets/links/blog.svg" alt="Blog" width="23%"></a>
